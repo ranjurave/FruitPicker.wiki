@@ -1,6 +1,6 @@
-Welcome to Shooter Game# 
+# Welcome to Shooter Game
 This is a fun game to kill time.
-Main Functionality#
+# Main Functionality
 Pick fruits scattered in the level as fast as you can
 ##Sub Functionalities 
 Do not pick bombs 
